@@ -1,0 +1,1 @@
+# Defines the canonical tasks (e.g., TaskLoginGithub).

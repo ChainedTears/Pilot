@@ -1,0 +1,1 @@
+# Central config (model paths, timeouts, stealth settings).

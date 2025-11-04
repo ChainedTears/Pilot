@@ -1,0 +1,1 @@
+# PerceptionModule: Injects JS, scrapes, and simplifies DOM.
